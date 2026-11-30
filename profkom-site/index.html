@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Профком Политеха — всегда на твоей стороне</title>
-  <meta name="description" content="Объединённая первичная профсоюзная организация Московского Политеха: защита прав, стипендии и выплаты, льготы, мероприятия.">
+  <meta name="description" content="Объединённая первичная профсоюзная организация Московского Политеха — студенты и работники: защита прав, поддержка, льготы, мероприятия.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&display=swap" rel="stylesheet">
@@ -21,12 +21,17 @@
     .where p { color: var(--blue); font-weight: 600; font-size: 19px; margin-top: 16px; line-height: 1.3; }
     .hero h1 { margin-top: 64px; max-width: 980px; position: relative; z-index: 1; }
     .hero-bottom { display: flex; justify-content: space-between; align-items: flex-end; gap: 32px; margin-top: 48px; flex-wrap: wrap; position: relative; z-index: 1; }
-    .partners { width: min(560px, 100%); height: auto; }
+    .partners { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 0; max-width: 100%; }
+    .partners img { display: block; height: 50px; width: auto; }
+    .partners .p-mgo { height: 18px; margin: 0 10px; }
+    @media (max-width: 640px) { .partners img { height: 44px; } .partners .p-mgo { height: 16px; margin: 0 8px; } }
     .hero .obj-heart { position: absolute; right: -40px; top: 140px; width: 380px; opacity: .95; }
     @media (max-width: 1100px) { .hero .obj-heart { width: 260px; right: -60px; top: 180px; opacity: .6; } }
     @media (max-width: 760px) {
       .where { text-align: left; }
-      .slogans { font-size: 16px; gap: 10px 22px; }
+      .slogans { font-size: 16px; gap: 0 22px; }
+      .slogans a { padding: 9px 0; }
+      .join-way a { display: inline-block; padding: 10px 0; }
       .hero h1 { margin-top: 40px; }
       .hero .obj-heart { width: 170px; top: auto; bottom: 120px; right: -40px; opacity: .5; }
     }
@@ -53,10 +58,11 @@
     .chair-main { padding: 48px; display: grid; grid-template-columns: 220px 1fr; gap: 28px 32px; align-items: start; }
     .chair-main .h2 { grid-column: 1 / -1; }
     .chair-photo { border: 4px solid var(--blue); border-radius: 8px; overflow: hidden; aspect-ratio: 4 / 5; }
-    .chair-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 30% 20%; }
+    .chair-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 18%; }
     .chair-name { font-size: 14px; color: var(--muted); margin-top: 10px; font-weight: 600; }
     .chair-text p + p { margin-top: 12px; }
     .chair-text p { font-size: 15.5px; }
+    .chair-sign { color: var(--muted); font-size: 14px !important; }
     .chair-quote { grid-column: 1 / -1; color: var(--blue); font-weight: 600; font-size: clamp(18px, 1.8vw, 23px); line-height: 1.3; }
     @media (max-width: 1000px) { .chair { grid-template-columns: 1fr; } .chair-side { padding: 32px; } .chair-side .logo svg { width: 200px; } }
     @media (max-width: 640px) { .chair-main { grid-template-columns: 1fr; padding: 28px 20px; } .chair-photo { max-width: 260px; } }
@@ -87,7 +93,12 @@
     /* ---------- ВКонтакте ---------- */
     .vk-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: stretch; }
     .vk-panel { background: var(--panel); border-radius: var(--radius); padding: 40px; position: relative; overflow: hidden; min-height: 340px; display: flex; flex-direction: column; justify-content: flex-end; }
-    .vk-panel > .obj { position: absolute; right: -30px; top: -20px; width: 220px; }
+    .vk-panel > .obj { position: absolute; right: -24px; top: -24px; width: 180px; pointer-events: none; }
+    .vk-panel .vk-logo { display: block; width: 64px; color: var(--ink); margin-bottom: 28px; }
+    .vk-panel .h2 { padding-right: 150px; hyphens: manual; }
+    @media (max-width: 640px) { .vk-panel .h2 { padding-right: 0; margin-top: 40px; } }
+    .vk-panel > :not(.obj) { position: relative; z-index: 1; }
+    @media (max-width: 640px) { .vk-panel { padding: 28px 22px; } .vk-panel > .obj { width: 130px; } }
     @media (max-width: 900px) { .vk-grid { grid-template-columns: 1fr; } }
   </style>
 </head>
@@ -101,23 +112,28 @@
       <div class="container">
         <div class="hero-top">
           <nav class="slogans" aria-label="Направления">
-            <a href="benefits.html#support">твоя поддержка</a>
-            <a href="benefits.html#economy">твоя экономия</a>
+            <a href="#audience">твоя поддержка</a>
+            <a href="#audience">твоя экономия</a>
             <a href="news.html">твой досуг</a>
             <a href="about.html#growth">твой рост</a>
           </nav>
           <div class="where">
             <span class="hours"><span>ПН–ПТ</span><span>10:30–17:30</span></span>
-            <p>ул. Большая Семёновская, д. 38<br>Аудитория В-202</p>
+            <p>ул. Большая Семёновская, д. 38<br>Аудитории В-202 и В-203</p>
           </div>
         </div>
         <h1 class="display">Твой проф.<br><span class="accent">Всегда на твоей стороне</span></h1>
         <div class="hero-bottom">
           <div class="row">
-            <a href="join.html" class="btn">Вступить в профсоюз</a>
-            <a href="benefits.html" class="btn ghost">Путеводитель по выплатам</a>
+            <a href="join.html" class="btn">Вступить в Профсоюз</a>
+            <a href="benefits.html" class="btn ghost">Студентам</a>
+            <a href="workers.html" class="btn ghost">Работникам</a>
           </div>
-          <img class="partners" src="img/partners.svg" alt="СКС Профсоюза, Общероссийский Профсоюз образования, Московский Политех, Профком Политеха">
+          <div class="partners" role="img" aria-label="СКС Профсоюза, Общероссийский Профсоюз образования, МГО Профсоюза, Московский Политех, Профком Политеха">
+            <img class="p-a" src="img/partners-a.svg" alt="">
+            <img class="p-mgo" src="img/mgoprof.png" alt="">
+            <img class="p-b" src="img/partners-b.svg" alt="">
+          </div>
         </div>
       </div>
     </section>
@@ -139,24 +155,47 @@
       <div class="container">
         <div class="section-head">
           <h2 class="h2">Профорганизация<br><span class="dark">Московского Политеха</span></h2>
-          <p class="lead">Команда единомышленников, которая делает твою жизнь лучше: <b>защищаем права</b>, помогаем со <b>стипендиями и выплатами</b>, организуем досуг и даём возможности для роста.</p>
+          <p class="lead">Объединённая первичная профсоюзная организация Московского Политеха — это объединение студентов и работников университета, которое защищает их права и интересы, помогает решать социальные вопросы, оказывает поддержку и создаёт возможности для развития и активного участия в жизни университета.</p>
         </div>
         <div class="grid c4">
-          <a href="benefits.html#support" class="card dir hover reveal">
+          <a href="#audience" class="card dir hover reveal">
             <span class="n">1</span><div class="h3">Твоя поддержка</div>
-            <p>Защита прав, материальная помощь, социальная стипендия и дотации.</p>
+            <p>Защита прав студентов и работников, материальная помощь, выплаты, дотации и компенсации.</p>
           </a>
-          <a href="benefits.html#economy" class="card blue dir hover reveal">
+          <a href="#audience" class="card blue dir hover reveal">
             <span class="n">2</span><div class="h3">Твоя экономия</div>
-            <p>Льготные цены, скидки партнёров и программа «ПрофПлюс».</p>
+            <p>Льготный ДМС, санатории, скидки партнёров и программа «ПрофПлюс».</p>
           </a>
           <a href="news.html" class="card dir hover reveal">
             <span class="n">3</span><div class="h3">Твой досуг</div>
-            <p>Выезды, экскурсии, театры, турниры и фестивали.</p>
+            <p>Экскурсии, туры, театры, турниры и фестивали — для тебя и твоей семьи.</p>
           </a>
           <a href="about.html#growth" class="card dir hover reveal">
             <span class="n">4</span><div class="h3">Твой рост</div>
-            <p>Студенческое соуправление, школы актива, гранты и проекты.</p>
+            <p>Школы актива, обучение, конкурсы, гранты и проекты.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Студентам и работникам ===== -->
+    <section class="section white tight" id="audience" style="scroll-margin-top:90px">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="h2">Один Профсоюз —<br><span class="dark">студенты и работники</span></h2>
+        </div>
+        <div class="grid c2">
+          <a href="benefits.html" class="card hover reveal">
+            <span class="pill blue">Студентам</span>
+            <div class="h3">Выплаты, защита прав, проекты</div>
+            <p>Стипендии и матпомощь, дотация членам Профсоюза, общежития, школы актива, фестивали и выезды.</p>
+            <span class="btn ghost mt-24">Подробнее →</span>
+          </a>
+          <a href="workers.html" class="card blue hover reveal">
+            <span class="pill light">Работникам</span>
+            <div class="h3" style="color:#fff">Поддержка, здоровье, отдых с семьёй</div>
+            <p style="color:#fff">Фонд помощи МГО, льготный ДМС, санатории, «Мать и дитя», театры и туры, коллективный договор.</p>
+            <span class="btn light mt-24">Подробнее →</span>
           </a>
         </div>
       </div>
@@ -174,45 +213,53 @@
               <div class="chair-name">Николай Михайлович Ниткин</div>
             </div>
             <div class="chair-text">
-              <p><b>2025 год стал для нас временем укрепления команды.</b> Мы реагировали на запросы членов Профсоюза и выстраивали системную обратную связь — в досуговых и образовательных проектах, в позиционировании нашего бренда в университете. <b>Итогом этой работы стало доверие: 73,4% студентов и 51% работников Московского Политеха.</b></p>
-              <p>Каждый день даёт нам новые возможности. Мы ответили на сотни вопросов, решили десятки проблем, провели успешную вступительную кампанию. Но это не предел!</p>
+              <p><b>Уважаемые коллеги!</b></p>
+              <p>Рад приветствовать вас на сайте профсоюзной организации Московского Политеха. Последние годы наша профсоюзная команда создаёт открытую информационную среду, благодаря которой каждый студент или сотрудник получает возможность проявить себя, расширить круг профессиональных контактов, развить компетенции и сделать шаг в своей карьерной траектории, участвовать в жизни Московского Политеха.</p>
+              <p>Используя информационную среду, мы решаем важные задачи — устанавливаем коммуникацию, формируем доверие в коллективе и поддержку в значимых событиях работы и жизни. Новый сайт — это продолжение работы в направлении эффективной коммуникации через цифровую среду и расширение базы знаний о возможностях профсоюзной организации в интересах члена профсоюза.</p>
+              <p><b>Наши ценности:</b> конструктивное взаимодействие, доверие, самореализация, взаимная поддержка, признание заслуг и достижений каждого.</p>
+              <p class="chair-sign">С уважением,<br>Председатель профорганизации Московского Политеха<br><b>Н. М. Ниткин</b></p>
             </div>
-            <p class="chair-quote">Самое ценное, что есть у Профсоюза — это люди. Инвестируя в людей, в непрерывное образование и в укрепление сообщества, мы обеспечиваем потенциал для развития на долгие годы вперёд</p>
+            <p class="chair-quote">Вместе мы формируем душевную среду Московского Политеха!</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ===== Итоги 2025 ===== -->
+    <!-- ===== Итоги 2026 (по постам сообщества ВК) ===== -->
     <section class="section">
       <div class="container">
         <div class="section-head">
-          <h2 class="h2">Итоги<br><span class="dark">2025 года</span></h2>
+          <h2 class="h2">Итоги<br><span class="dark">2026 года</span></h2>
           <a href="about.html" class="btn ghost">Подробнее о нас</a>
         </div>
-        <div class="stats2">
-          <div class="stat-row reveal"><b>73,4%</b><span>студентов — члены Профсоюза</span></div>
-          <div class="stat-row reveal"><b>51%</b><span>работников Московского Политеха в Профсоюзе</span></div>
-          <div class="stat-row reveal"><b>&gt;1500</b><span>обращений обработано через социальные сети и звонки</span></div>
-          <div class="stat-row reveal"><b>&gt;5000</b><span>заявлений на материальную помощь, дотации и социальную стипендию</span></div>
-          <div class="stat-row reveal"><b>&gt;3000</b><span>человек — общий охват участников мероприятий</span></div>
-          <div class="stat-row reveal"><b>10</b><span>проектов актива поддержаны «Росмолодёжь.Гранты»</span></div>
+        <div class="grid c3">
+          <div class="card reveal"><span class="pill blue">Гранты</span><div class="h3">Проекты активистов</div><p>Студенты-активисты выиграли «Росмолодёжь.Гранты» и получили поддержку на свои проекты.</p></div>
+          <div class="card reveal"><span class="pill blue">Всероссийский уровень</span><div class="h3">«Ты — лидер»</div><p>Провели у себя Всероссийский конкурс — команды из разных федеральных округов.</p></div>
+          <div class="card reveal"><span class="pill blue">Медиа</span><div class="h3">«Точка сбора»</div><p>Провели медиафорум «Точка сбора. Московский Политех» для студенческих медиа.</p></div>
+          <div class="card reveal"><span class="pill blue">Работникам</span><div class="h3">Новый коллективный договор</div><p>Дополнительные дни отпуска и гарантии для работников университета.</p></div>
+          <div class="card reveal"><span class="pill blue">Семьи</span><div class="h3">Фестиваль «Умка»</div><p>Семьи работников и студентов провели выходной на детском фестивале.</p></div>
+          <div class="card reveal"><span class="pill blue">Актив</span><div class="h3">Награждение</div><p>На летнем награждении Профорганизация отметила своих активистов.</p></div>
         </div>
       </div>
     </section>
 
-    <!-- ===== Достижения ===== -->
+    <!-- ===== Достижения 2026 (по постам сообщества ВК) ===== -->
     <section class="section panel">
       <div class="container ach-grid">
         <div class="reveal">
-          <h2 class="h2">Особые<br><span class="dark">достижения</span></h2>
-          <p class="lead mt-24"><b>В 2025 году студенческая секция продолжила демонстрировать высокие результаты на различных уровнях</b></p>
+          <h2 class="h2">Достижения<br><span class="dark">2026 года</span></h2>
+          <p class="lead mt-24"><b>В 2026 году студенты и работники Профкома Политеха побеждали на университетском, городском и всероссийском уровнях</b></p>
           <ul class="dash ach-list mt-24">
-            <li><b>3 место</b> во Всероссийском рейтинге студенческих объединений «ПроЛидер»</li>
-            <li><b>Премия «ПИК» Московского Политеха</b> — Профком Политеха лауреат в номинации «Победа года»</li>
-            <li><b>Студсовет общежития №6</b> — 3 место в конкурсе на лучший студенческий совет общежития г. Москвы</li>
-            <li><b>Профбюро Высшей школы печати и медиаиндустрии</b> — 4 место в региональном конкурсе «Лучшее профбюро»</li>
-            <li>Профорганизация стала членом <b>Евразийской ассоциации профсоюзных организаций университетов</b></li>
+            <li><b>«Эффективная профсоюзная организация»</b> — так МГО Профсоюза образования оценила нашу работу по итогам 2025 года</li>
+            <li><b>Наставничество</b> — Елена Крутина победила в номинации «Лучший наставник» конкурса ВАО, Валентина Кожухова стала призёром конкурса «Наставник в сфере образования — 2026»</li>
+            <li><b>«Созвездие Лидеров»</b> — победа в номинации «Лучшая практика организации досуга студентов» среди органов студенческого самоуправления Москвы</li>
+            <li><b>Гранты Мэра Москвы</b> — победа с проектом форума студенческих команд г. Москвы «Ты — лидер»</li>
+            <li><b>«Росмолодёжь.Гранты»</b> — студенты-активисты получили поддержку своих проектов, а также гранты на медиашколу «Сигнал», турслёт «Под открытым небом» и автопробег «Сквозь века»</li>
+            <li><b>Конкурс Московской Федерации профсоюзов</b> — Информационная комиссия победила в номинациях «Профсоюзный SMM» и «Лучший профсоюзный видеоролик»</li>
+            <li><b>Всероссийский конкурс студенческих СМИ «Фокус»</b> — победа в номинации «Лучшее медиасопровождение профсоюзного проекта» и лауреатства</li>
+            <li><b>Премия «ПИК» Московского Политеха</b> — Информационная комиссия победила в номинации «Медиа года», активисты стали победителями и лауреатами в номинациях «Персона года»</li>
+            <li><b>Профбюро ФИТ</b> — призёр конкурса на лучшее профбюро Москвы «Ты — лидер»; <b>студсовет общежития</b> — призёр регионального форума «ОБЩАГА»</li>
+            <li><b>Всероссийская премия «Достояние»</b> — Юлия Федотова и Диана Полюха в шорт-листе, Школа «Стремление к совершенству» — в финале</li>
           </ul>
         </div>
         <div class="ach-side reveal">
@@ -237,21 +284,21 @@
     <section class="section blue">
       <div class="container join-wrap">
         <div class="reveal">
-          <span class="bubble">мне бы хотелось найти <b>настоящих друзей</b> в университете</span>
-          <h2 class="h2 mt-32">Вступай<br>в профсоюз</h2>
-          <p class="lead mt-24">Это несколько минут онлайн — или один визит в аудиторию В-202.</p>
+          <span class="bubble">хочется, чтобы рядом были <b>свои люди</b> — и в учёбе, и в работе</span>
+          <h2 class="h2 mt-32">Вступай<br>в Профсоюз</h2>
+          <p class="lead mt-24">Студентам и работникам — несколько минут онлайн или один визит в аудитории В-202 и В-203.</p>
           <div class="join-obj"><img class="obj" src="img/3d/star.png" alt=""></div>
         </div>
         <div class="join-ways reveal">
           <div class="join-way">
             <span class="pill blue">Онлайн</span>
             <b>За 5 минут</b>
-            <p>На сайте Общероссийского Профсоюза образования или через чат-бот «Твой проф».</p>
+            <p>На сайте Общероссийского Профсоюза образования.</p>
             <a href="join.html">Пошаговая инструкция →</a>
           </div>
           <div class="join-way">
             <span class="pill dark">Лично</span>
-            <b>Аудитория В-202</b>
+            <b>В-202 и В-203</b>
             <p>Б. Семёновская, 38. Пн–Пт с 10:30 до 17:30 — заполним заявление вместе.</p>
             <a href="contacts.html">Как добраться →</a>
           </div>
@@ -263,20 +310,20 @@
     <section class="section">
       <div class="container vk-grid">
         <div class="reveal">
-          <h2 class="h2">Сообщество<br><span class="dark">ВКонтакте</span></h2>
-          <p class="lead mt-24">Официальный и основной канал коммуникации студентов и Профорганизации. Здесь выходят <b>членские предложения, анонсы выплат</b> и культурно-массовых мероприятий.</p>
-          <div class="stat-row mt-32"><b>11 700+</b><span>подписчиков</span></div>
-          <div class="row mt-32">
+          <h2 class="h2">Мы<br><span class="dark">на связи</span></h2>
+          <p class="lead mt-24">Сообщество ВКонтакте и Telegram — для студентов, отдельный Telegram и MAX — для работников. Здесь выходят <b>членские предложения, анонсы выплат</b> и мероприятий.</p>
+                    <div class="row mt-32">
             <a href="#" data-site="vk" target="_blank" rel="noopener" class="btn">Перейти в сообщество</a>
-            <a href="#" data-site="tg" target="_blank" rel="noopener" class="btn ghost">Telegram-канал</a>
+            <a href="#" data-site="tg" target="_blank" rel="noopener" class="btn ghost">Telegram студентов</a>
+            <a href="#" data-site="tgStaff" target="_blank" rel="noopener" class="btn ghost">Telegram работников</a>
           </div>
         </div>
         <div class="vk-panel reveal">
           <img class="obj" src="img/3d/wallet.png" alt="">
-          <span data-logo style="display:block;width:64px;color:var(--ink);position:absolute;left:40px;top:36px"></span>
-          <div class="h2" style="font-size:clamp(28px,3.2vw,44px)">Всё о выплатах — в одном месте</div>
-          <p class="mt-16">Стипендии, материальная помощь, дотация — суммы, сроки и порядок подачи.</p>
-          <a href="benefits.html" class="btn dark mt-24" style="align-self:flex-start">Путеводитель по выплатам</a>
+          <span data-logo class="vk-logo"></span>
+          <div class="h2" style="font-size:clamp(28px,3.2vw,44px)">Льготы и поддержка — в одном месте</div>
+          <p class="mt-16">Выплаты и стипендии для студентов, ДМС, санатории и помощь для работников.</p>
+          <div class="row mt-24"><a href="benefits.html" class="btn dark">Студентам</a><a href="workers.html" class="btn ghost">Работникам</a></div>
         </div>
       </div>
     </section>

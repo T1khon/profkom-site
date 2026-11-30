@@ -33,7 +33,7 @@
 
   /* ---------- Навигация ---------- */
   const NAV = [
-    ["index.html", "Главная"], ["about.html", "О нас"], ["benefits.html", "Льготы и помощь"],
+    ["index.html", "Главная"], ["about.html", "О нас"], ["benefits.html", "Студентам"], ["workers.html", "Работникам"],
     ["join.html", "Как вступить"], ["news.html", "Новости"], ["documents.html", "Документы"],
     ["team.html", "Команда"], ["faq.html", "FAQ"], ["contacts.html", "Контакты"]
   ];
@@ -151,6 +151,7 @@
     const render = (cat) => {
       const list = all.filter((n) => !cat || n.category === cat).slice(0, limit);
       box.innerHTML = list.length ? list.map(newsCard).join("") : `<p class="lead">Пока новостей нет.</p>`;
+      if (window.typograf) window.typograf(box);
       observe(box.querySelectorAll(".reveal"));
     };
     const filters = document.querySelector(`[data-news-filters="${box.id}"]`);
@@ -167,7 +168,27 @@
     render("");
   });
 
+
+  /* ---------- Типографика: короткие слова не висят в конце строки ---------- */
+  const SHORT = /(^|[\s(«„"—])((?:[А-ЯЁа-яёA-Za-z]{1,2}|для|при|без|под|над|про|или|изо|обо|ото|из-за|из-под)) +/g;
+  function typograf(root) {
+    const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
+      acceptNode: (n) => n.parentNode && /^(SCRIPT|STYLE|TEXTAREA|CODE|PRE)$/.test(n.parentNode.nodeName) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT
+    });
+    const nodes = []; while (w.nextNode()) nodes.push(w.currentNode);
+    nodes.forEach((n) => {
+      let t = n.nodeValue;
+      if (!/\S/.test(t)) return;
+      t = t.replace(SHORT, "$1$2\u00A0").replace(SHORT, "$1$2\u00A0"); // дважды — для цепочек «и в»
+      t = t.replace(/ +([—–])/g, "\u00A0$1");          // тире не переносится на новую строку
+      t = t.replace(/(\d) +(?=[₽%]|руб|тыс|млн|г\.|год|мест|чел)/g, "$1\u00A0");
+      if (t !== n.nodeValue) n.nodeValue = t;
+    });
+  }
+  window.typograf = typograf;
+
   observe(document.querySelectorAll(".reveal"));
+  typograf(document.body);
 
   /* ---------- Счётчики ---------- */
   const counters = document.querySelectorAll("[data-count]");

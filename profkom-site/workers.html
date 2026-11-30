@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Работникам — Профком Политеха</title>
+  <meta name="description" content="Профсоюз для работников Московского Политеха: материальная поддержка, льготный ДМС, санатории, отдых с детьми, обучение, коллективный договор. Приём в аудиториях В-202 и В-203.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .subnav { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 32px; position: relative; z-index: 1; }
+    .subnav a { padding: 10px 16px; border-radius: 999px; border: 2px solid var(--ink); font-weight: 700; font-size: 14.5px; transition: all .15s; }
+    .subnav a:hover { background: var(--ink); color: #fff; }
+    .w-sec { scroll-margin-top: 90px; }
+    .money { font-size: clamp(30px, 3.4vw, 44px); font-weight: 900; color: var(--blue); line-height: 1; margin-top: 14px; letter-spacing: -.01em; }
+    .card.dark .money, .card.blue .money { color: #fff; }
+    .card .h3 + p, .card .money + p { margin-top: 10px; }
+    .facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; margin-top: 40px; }
+    .facts .fact b { display: block; font-size: clamp(34px, 4vw, 52px); font-weight: 900; color: var(--blue); line-height: 1; }
+    .facts .fact span { display: block; margin-top: 10px; font-weight: 600; color: var(--text); }
+    @media (max-width: 800px) { .facts { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="crumbs"><a href="index.html">Главная</a> / Работникам</div>
+        <h1 class="display">Профсоюз<br><span class="accent">для работников</span></h1>
+        <p class="lead">Мы объединённая организация: в одной команде студенты, преподаватели и сотрудники Московского Политеха. Для работников — материальная поддержка, здоровье, отдых с семьёй, обучение и защита трудовых прав.</p>
+        <nav class="subnav" aria-label="Разделы для работников">
+          <a href="#support">Поддержка</a>
+          <a href="#health">Здоровье</a>
+          <a href="#kids">Дети Политеха</a>
+          <a href="#leisure">Отдых и спорт</a>
+          <a href="#growth">Обучение и конкурсы</a>
+          <a href="#contract">Коллективный договор</a>
+          <a href="#join">Как вступить</a>
+        </nav>
+      </div>
+      <div class="mascot" data-mascot="wallet"></div>
+    </section>
+
+    <!-- Цифры -->
+    <section class="section white tight">
+      <div class="container">
+        <div class="facts">
+          <div class="fact reveal"><b>2026–2029</b><span>новый коллективный договор с дополнительными гарантиями для сотрудников</span></div>
+          <div class="fact reveal"><b>2025</b><span>по итогам года признаны «Эффективной профсоюзной организацией» — оценка МГО Профсоюза образования</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Поддержка -->
+    <section class="section w-sec" id="support">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="h2">Материальная<br><span class="accent">поддержка</span></h2>
+        </div>
+        <div class="grid c3">
+          <div class="card reveal">
+            <span class="pill blue">Фонд МГО Профсоюза</span>
+            <div class="h3">Помощь в важных жизненных ситуациях</div>
+            <ul class="dash mt-16">
+              <li>рождение ребёнка</li>
+              <li>свадьба двух членов Профсоюза</li>
+              <li>смерть члена Профсоюза</li>
+              <li>несчастный случай в быту</li>
+              <li>ущерб имуществу</li>
+              <li>воспитание ребёнка-инвалида до 18 лет</li>
+            </ul>
+            <p class="mt-16">Заявление, согласие, подтверждающие документы, копии паспорта, СНИЛС, ИНН и реквизиты — в Профком, <b>ауд. В-202 и В-203</b>.</p>
+          </div>
+          <div class="card reveal">
+            <span class="pill blue">Спорт</span>
+            <div class="h3">Возврат за фитнес и бассейн</div>
+            <div class="money">20%</div>
+            <p>стоимости абонемента — в пределах установленного лимита. До 5-го числа следующего месяца принесите договор, чек и реквизиты карты.</p>
+            <p class="mt-16">В клубах-партнёрах МГО «Проффитнес» (World Class, X-Fit, «СССР», Spirit) — скидка 20% по номеру профбилета.</p>
+          </div>
+          <div class="card reveal">
+            <span class="pill blue">Дети и внуки</span>
+            <div class="h3">Компенсация новогодних представлений</div>
+            <div class="money">30%</div>
+            <p>стоимости билета — в пределах установленного лимита. Представление — с 20 декабря по 10 января, документы — с 12 по 31 января в В-202 или В-203: оригиналы билетов, заявление, реквизиты.</p>
+          </div>
+        </div>
+        <p class="note mt-32"><b>ПрофПлюс.</b> По номеру профбилета — скидки партнёров федеральной программы: продукты, лекарства, оптика, кино, путешествия. Номер можно узнать в <a class="accent" href="#" data-site="bot" target="_blank" rel="noopener">чат-боте «Твой проф»</a>.</p>
+      </div>
+    </section>
+
+    <!-- Здоровье -->
+    <section class="section white w-sec" id="health">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="h2">Здоровье<br><span class="accent">и оздоровление</span></h2>
+        </div>
+        <div class="grid c2">
+          <div class="card blue reveal">
+            <span class="pill light">ДМС</span>
+            <div class="h3" style="color:#fff">Льготный полис ДМС</div>
+            <p style="color:#fff">Значительно дешевле полной стоимости, цена не зависит от возраста. Поликлиники, стоматология, вызов врача на дом. Оформить можно на себя и членов семьи.</p>
+            <p class="mt-16" style="color:#fff">Сбор заявок — ежегодно в сентябре–октябре. Пришлите ФИО, дату рождения, телефон и подразделение на <a href="#" data-site="email" style="color:#fff;text-decoration:underline"></a> с темой «ДМС».</p>
+          </div>
+          <div class="card reveal">
+            <span class="pill blue">Санатории</span>
+            <div class="h3">Путёвки «Профкурорта»</div>
+            <p>Скидка от 7 до 20% члену Профсоюза и его семье в здравницах ФНПР. <b>До 15 марта 2027 — скидка 30%</b> на санатории Кавказских Минеральных Вод.</p>
+            <a href="https://www.profputevka.ru" target="_blank" rel="noopener" class="btn ghost mt-24">Выбрать на profputevka.ru →</a>
+          </div>
+          <div class="card reveal">
+            <span class="pill blue">Пенсионерам и предпенсионерам</span>
+            <div class="h3">Бесплатное санаторное лечение</div>
+            <p>14 дней в санаториях ЦФО с июля по октябрь. Заявление, медицинская справка 070/у и копия СНИЛС — весной в Профком, В-202 и В-203. Количество путёвок ограничено.</p>
+          </div>
+          <div class="card reveal">
+            <span class="pill blue">Право</span>
+            <div class="h3">Диспансеризация с сохранением зарплаты</div>
+            <ul class="dash mt-16">
+              <li>18–39 лет — 1 рабочий день раз в 3 года</li>
+              <li>от 40 лет — 1 рабочий день каждый год</li>
+              <li>предпенсионеры и работающие пенсионеры — 2 рабочих дня каждый год</li>
+            </ul>
+            <p class="mt-16">Нужно письменное заявление и согласованная дата.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Дети -->
+    <section class="section w-sec" id="kids">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="h2">Дети<br><span class="accent">Политеха</span></h2>
+        </div>
+        <div class="grid c3">
+          <div class="card reveal">
+            <span class="pill blue">МГО Профсоюза</span>
+            <div class="h3">«Мать и дитя»</div>
+            <p>Дотация на путёвку на каждого — работника и ребёнка. Пансионаты на Чёрном море, в Подмосковье и Беларуси. По возвращении — дополнительная дотация от Профкома.</p>
+          </div>
+          <div class="card reveal">
+            <span class="pill blue">Каждый год</span>
+            <div class="h3">Фестиваль «Умка»</div>
+            <p>Детский фестиваль творчества и спорта для детей и внуков работников и студентов от 3 до 14 лет. Ближайший — «Умка — 2026», 4 декабря.</p>
+          </div>
+          <div class="card reveal">
+            <span class="pill blue">Подарки</span>
+            <div class="h3">Первоклассникам и выпускникам</div>
+            <p>Канцелярский набор — детям и внукам, которые идут в первый класс, сувенир — выпускникам школ. А ещё скидка 25% на программы для школьников в Московском Политехе.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Отдых -->
+    <section class="section dark w-sec" id="leisure">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="h2">Отдых<br><span class="accent">и спорт</span></h2>
+        </div>
+        <div class="grid c4">
+          <div class="card dark reveal"><span class="pill blue">Культура</span><div class="h3" style="color:#fff">Театры −50%</div><p style="color:#ccc">Каждый месяц — подборка спектаклей со скидкой 45–50%: МХАТ им. Горького, МХТ им. Чехова, театр Российской армии и другие.</p></div>
+          <div class="card dark reveal"><span class="pill blue">Путешествия</span><div class="h3" style="color:#fff">Туры и экскурсии</div><p style="color:#ccc">Архыз, Алтай, Приэльбрусье, Псков, Павловский Посад, музеи и Звёздный городок — вместе с коллегами и семьями.</p></div>
+          <div class="card dark reveal"><span class="pill blue">Спорт</span><div class="h3" style="color:#fff">Кубок Профкома</div><p style="color:#ccc">Турниры по волейболу и боулингу, «Жить. Учить. Бежать», «Человек идущий», экосплав на каяках.</p></div>
+          <div class="card dark reveal"><span class="pill blue">Актив</span><div class="h3" style="color:#fff">Школа профактива</div><p style="color:#ccc">Выезд для профоргов подразделений: тренинги, право, восстановление ресурса и тимбилдинг.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Обучение и конкурсы -->
+    <section class="section white w-sec" id="growth">
+      <div class="container split" style="align-items:start">
+        <div class="reveal">
+          <h2 class="h2">Обучение<br><span class="accent">и конкурсы</span></h2>
+          <p class="lead mt-24">Бесплатные курсы в Учебном центре Московской Федерации профсоюзов: эмоциональная компетентность, публичные выступления, психология управления и переговоров, стрессоустойчивость. Запись — через Профком или профбюро.</p>
+          <p class="mt-16">А ещё — встречи «Суаре с Профсоюзом» с мастер-классами для коллег, например «Гранты: от идеи до победы».</p>
+        </div>
+        <div class="card reveal">
+          <div class="h3" style="margin-top:0">Конкурсы для сотрудников</div>
+          <ul class="dash mt-16">
+            <li><b>«Молодой преподаватель вуза г. Москвы»</b> — конкурс МГО Профсоюза для штатных преподавателей</li>
+            <li><b>«Наставник в сфере образования»</b> — в 2026 году Валентина Кожухова стала призёром</li>
+            <li><b>«Лучшие наставники ВАО»</b> — победа Елены Крутиной, заместителя председателя Профорганизации</li>
+            <li><b>«Созвездие талантов»</b> — творческий конкурс Евразийской ассоциации профорганизаций университетов</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Коллективный договор -->
+    <section class="section w-sec" id="contract">
+      <div class="container split" style="align-items:start">
+        <div class="reveal">
+          <span class="tag"><span>2026</span><span>2029</span></span>
+          <h2 class="h2 mt-24">Коллективный<br><span class="accent">договор</span></h2>
+          <p class="lead mt-24">Утверждён 1 октября 2026 года на конференции Московского Политеха. Это основа социального партнёрства университета и работников — его готовит и защищает Профорганизация.</p>
+        </div>
+        <div class="card blue reveal">
+          <div class="h3" style="margin-top:0;color:#fff">Что нового для сотрудников</div>
+          <ul class="squares mt-16">
+            <li style="color:#fff">Дополнительные дни отпуска, если ваши близкие участвуют в СВО</li>
+            <li style="color:#fff">Оплачиваемые выходные при бракосочетании и рождении ребёнка</li>
+            <li style="color:#fff">Дополнительные дни к отпуску за стаж работы в университете</li>
+            <li style="color:#fff">Выходной 1 сентября с сохранением зарплаты родителям младших школьников — заявление через КЭДО в личном кабинете сотрудника</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Вступить -->
+    <section class="section blue w-sec" id="join">
+      <div class="container">
+        <div class="grid c2">
+          <div class="reveal">
+            <h2 class="h2" style="color:#fff">Как вступить<br>работнику</h2>
+            <p class="lead mt-24" style="color:#fff">Наша организация входит в Общероссийский Профсоюз образования и работает на основании ФЗ «О профессиональных союзах» № 10-ФЗ.</p>
+            <div class="row mt-24">
+              <a href="#" data-site="joinStaff" target="_blank" rel="noopener" class="btn light">Вступить онлайн →</a>
+              <a href="#" data-site="bot" target="_blank" rel="noopener" class="btn dark">Узнать номер профбилета</a>
+            </div>
+          </div>
+          <div class="card reveal">
+            <div class="h3" style="margin-top:0">Профком для работников</div>
+            <ul class="squares mt-16">
+              <li>ул. Большая Семёновская, д. 38, <b>ауд. В-202 и В-203</b></li>
+              <li><a class="accent" href="#" data-site="phone"></a></li>
+              <li><a class="accent" href="#" data-site="email"></a></li>
+            </ul>
+            <div class="row mt-24">
+              <a href="#" data-site="tgStaff" target="_blank" rel="noopener" class="btn">Telegram для работников</a>
+              <a href="#" data-site="maxStaff" target="_blank" rel="noopener" class="btn ghost">Канал в MAX</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
